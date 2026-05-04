@@ -1,0 +1,14 @@
+{
+  "name": "dev-journey-blog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal side project blog and development journey CMS prototype.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

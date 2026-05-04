@@ -1,0 +1,105 @@
+{
+  "profile": {
+    "name": "Jacky Lab",
+    "github": "https://github.com/jacky105402002",
+    "tagline": "把 side project、AI coding workflow 與產品規格化實驗整理成可展示的開發歷程。",
+    "intro": "這個部落格記錄從產品想法、需求整理、規格生成、UI 線稿到工程分享的完整開發路徑。"
+  },
+  "projects": [
+    {
+      "id": "ui-writer",
+      "name": "UI-writer",
+      "repo": "https://github.com/jacky105402002/UI-writer",
+      "status": "featured",
+      "category": "AI Workflow",
+      "summary": "把 PM/MPL 需求文件轉成可審閱 HTML 線稿的標準化工作流。",
+      "story": "這個專案適合作為部落格主軸，因為它把需求、AI 協作、wiremd、HTML 預覽與 Figma 深化串成一個可說明的方法論。",
+      "highlights": ["需求文件標準化", "Codex/Claude Code skill", "wiremd HTML 線稿", "Figma 匯入流程"],
+      "visibility": "public"
+    },
+    {
+      "id": "mvp-poc-spec-builder",
+      "name": "MVP/POC Spec Builder",
+      "repo": "https://github.com/jacky105402002/mvp-poc-spec-builder",
+      "status": "featured",
+      "category": "Product Specification",
+      "summary": "把早期產品探索整理成 AI-ready MVP/POC 規格文件的 Codex skill。",
+      "story": "它補上 UI-writer 之前的上游階段，讓部落格能展示你如何把模糊需求變成可交給 AI agent 或工程團隊的規格。",
+      "highlights": ["產品探索", "MVP/POC 規格", "SDD 前置整理", "需求降噪"],
+      "visibility": "public"
+    },
+    {
+      "id": "engineer-post-writer",
+      "name": "Engineer Post Writer",
+      "repo": "https://github.com/jacky105402002/engineer-post-writer",
+      "status": "featured",
+      "category": "Developer Content",
+      "summary": "把工程筆記、專案更新與 AI coding 實驗整理成 LinkedIn/Threads 貼文。",
+      "story": "這個專案很適合成為部落格後台的內容延伸工具：開發紀錄不只留在 repo，也能被整理成公開敘事。",
+      "highlights": ["工程敘事", "社群貼文", "AI coding 實驗", "內容再利用"],
+      "visibility": "public"
+    },
+    {
+      "id": "theforestmelody",
+      "name": "theforestmelody",
+      "repo": "https://github.com/jacky105402002/theforestmelody",
+      "status": "candidate",
+      "category": "Interactive Project",
+      "summary": "大型公開 side project，適合補截圖、Demo 與開發故事後放入作品集。",
+      "story": "目前 README 資訊偏少，但 repo 體積較大，可能有實作內容可整理成一篇案例研究。",
+      "highlights": ["待補 README", "待補 Demo", "待補技術棧"],
+      "visibility": "public"
+    },
+    {
+      "id": "tcross-new",
+      "name": "Tcross-NEW",
+      "repo": "https://github.com/jacky105402002/Tcross-NEW",
+      "status": "candidate",
+      "category": "Application Project",
+      "summary": "大型公開應用專案，適合補產品定位與開發歷程。",
+      "story": "目前 README 只有標題，但 repo 體積大，建議後續先補一頁專案簡介與主要畫面。",
+      "highlights": ["待補產品定位", "待補截圖", "待補架構說明"],
+      "visibility": "public"
+    },
+    {
+      "id": "kaohsiung-travel-web",
+      "name": "Kaohsiung Travel Web Zeabur Demo",
+      "repo": "https://github.com/jacky105402002/kaohsiung-travel-web-zeabur-demo",
+      "status": "supporting",
+      "category": "Web Demo",
+      "summary": "部署與 Web demo 類型的輔助展示專案。",
+      "story": "可以放在歷程區，作為部署、demo hosting 或區域主題網站實驗的紀錄。",
+      "highlights": ["Zeabur", "Web demo", "部署實驗"],
+      "visibility": "public"
+    }
+  ],
+  "posts": [
+    {
+      "id": "build-public-dev-journey",
+      "title": "把 side project 整理成可公開展示的開發歷程",
+      "date": "2026-05-04",
+      "status": "published",
+      "tags": ["GitHub", "Side Project", "Portfolio"],
+      "excerpt": "第一步不是把所有 repo 都放上來，而是選出能說清楚方法論、問題意識與成果的專案。",
+      "body": "這個部落格的核心不是單純羅列 GitHub repo，而是把每個 side project 放回開發脈絡：為什麼做、解決什麼問題、怎麼設計、留下什麼可複用的方法。第一批內容會以 UI-writer、MVP/POC Spec Builder、Engineer Post Writer 作為主軸，因為它們共同構成一條從產品探索到工程分享的工作流。"
+    },
+    {
+      "id": "workflow-from-requirements-to-ui",
+      "title": "從需求整理到 UI 線稿：UI-writer 的工作流雛形",
+      "date": "2026-05-01",
+      "status": "draft",
+      "tags": ["AI Workflow", "UI", "Figma"],
+      "excerpt": "UI-writer 把散落的需求資料拆成 PM、工程師、設計師都能接手的三段式流程。",
+      "body": "UI-writer 值得作為案例文章，因為它不是單點工具，而是一套跨角色交接流程。PM 先整理 SDD、UserFlow、UI 文件，工程師用 skill 產出 wiremd 與 HTML，設計師再匯入 Figma 深化。這篇文章可以寫設計動機、資料夾結構、demo 流程，以及為什麼先做線稿而不是直接做高保真畫面。"
+    },
+    {
+      "id": "spec-before-code",
+      "title": "在寫 code 之前，先把 MVP/POC 規格收斂清楚",
+      "date": "2026-05-01",
+      "status": "draft",
+      "tags": ["MVP", "POC", "Product Spec"],
+      "excerpt": "MVP/POC Spec Builder 的價值在於降低早期需求的模糊空間。",
+      "body": "很多 side project 卡住不是因為寫不出程式，而是還沒說清楚要驗證什麼。MVP/POC Spec Builder 可以整理產品想法、使用者情境、商業限制與技術假設，輸出能交給 AI 或工程團隊繼續工作的規格。"
+    }
+  ]
+}
